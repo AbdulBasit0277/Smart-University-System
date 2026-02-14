@@ -53,5 +53,4 @@ public class University {
             System.out.println("Candidate is not from the University");
         }
     }
-
 }

@@ -19,5 +19,4 @@ public class Professor extends Person {
         System.out.println("Department: " + department.toUpperCase());
         System.out.println("Montly Salary : $" + getSalary());
     }
-
 }

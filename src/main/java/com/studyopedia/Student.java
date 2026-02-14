@@ -35,5 +35,7 @@ public class Student extends Person {
         super.displayInfo();
         System.out.println("GPA: " + gpa + "|Status : " + getGrade());
         System.out.println("Tuition Due : $" + calcTuition());
-    }
+   }
 }
+
+

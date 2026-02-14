@@ -39,5 +39,4 @@ public class Person {
     public void displayInfo() {
         System.out.println("Name: " + name + " |ID :" + id + " |Email : " + email);
     }
-
 }
